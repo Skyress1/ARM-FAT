@@ -20,7 +20,7 @@ To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-
 </p>
 
 <p align="center">
-  <em>Figure 1. Each ARM-FAT client uses the cosine similarity between clean and adversarial model outputs to weight the AVmixup loss during local training.</em>
+  <em>Figure 1. Overview of the proposed ARM-FAT framework, integrating natural loss, robust loss, and cosine similarity-based adaptive weighting during local training in federated learning.</em>
 </p>
 
 ## Experiments
