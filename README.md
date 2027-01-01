@@ -3,7 +3,7 @@
 **Eyüpcan Çelik and Mehmet Kemal Güllü**<br>
 *Department of Electrical and Electronics Engineering, İzmir Bakırçay University, İzmir, Türkiye*
 
-**arXiv** · Coming soon &nbsp; | &nbsp; [Method overview](#method-overview) &nbsp; | &nbsp; [Experiments](#experiments) &nbsp; | &nbsp; [Getting started](#getting-started) &nbsp; | &nbsp; [Citation](#citation)
+[arXiv:2612.51060](https://arxiv.org/abs/2612.51060) &nbsp; | &nbsp; [Method overview](#method-overview) &nbsp; | &nbsp; [Experiments](#experiments) &nbsp; | &nbsp; [Getting started](#getting-started) &nbsp; | &nbsp; [Citation](#citation)
 
 This repository contains the official implementation of ARM-FAT. The manuscript extends our [earlier conference paper](https://doi.org/10.1109/SIU66497.2025.11112160), presented at the 33rd Signal Processing and Communications Applications Conference (SIU 2025).
 
@@ -70,17 +70,32 @@ py -3.8 -m venv .venv
 
 ## Citation
 
-The arXiv link and BibTeX entry for the extended manuscript will be added here once the preprint is available.
+If you use ARM-FAT in your research, please cite our [arXiv preprint](https://arxiv.org/abs/2612.51060).
+
+```bibtex
+@misc{çelik2026armfatadaptivevertexmixup,
+      title={ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks}, 
+      author={Eyüpcan Çelik and Mehmet Kemal Güllü},
+      year={2026},
+      eprint={2612.51060},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.51060}, 
+}
+```
 
 If you use the earlier [SIU 2025 conference paper](https://ieeexplore.ieee.org/abstract/document/11112160/), please cite it as follows.
 
 ```bibtex
-@inproceedings{celik2025enhanced,
-  author    = {Çelik, Eyüpcan and Güllü, Mehmet Kemal},
-  title     = {Enhanced Training with Adaptive Vertex Mixup Against Adversarial Attacks in Federated Learning},
-  booktitle = {2025 33rd Signal Processing and Communications Applications Conference (SIU)},
-  year      = {2025},
-  pages     = {1--4},
-  doi       = {10.1109/SIU66497.2025.11112160}
-}
+@INPROCEEDINGS{11112160,
+  author={Çelik, Eyüpcan and Güllü, Mehmet Kemal},
+  booktitle={2025 33rd Signal Processing and Communications Applications Conference (SIU)}, 
+  title={Enhanced Training with Adaptive Vertex Mixup Against Adversarial Attacks in Federated Learning}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-4},
+  keywords={Training;Data privacy;Adaptation models;Federated learning;Scalability;Signal processing algorithms;Signal processing;Robustness;Servers;Security;federated adversarial training;federated learning;adversarial attacks},
+  doi={10.1109/SIU66497.2025.11112160}}
+
 ```
